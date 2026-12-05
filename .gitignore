@@ -1,0 +1,42 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Generated files and local data
+frames/
+uploads/
+backend/outputs/
+backend/uploads/
+temp/
+tmp/
+*.log
+
+# Backups
+frontend-backup-before-redesign/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+frontend/AGENTS.md
+frontend/CLAUDE.md
+tumbnail_generator.py

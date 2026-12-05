@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+opencv-python
+numpy
+Pillow
+google-genai
+openai
+streamlit
